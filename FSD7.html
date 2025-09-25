@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online book store</title>
+</head>
+<body>
+
+  <table border="1" width="100%" style="border-collapse: collapse;">
+     <tr>
+      
+      <td colspan="5" align="center">
+        <img src="/images/logo2.png" alt="Book Icon" style="display: inline-block; vertical-align: middle; margin-right: 10px; height: 100px; width:100px">
+        <h1 style="display: inline-block; vertical-align: middle; margin: 0;">Online Book Store</h1>
+      </td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <!-- Navigation bar -->
+  <nav>
+    <table align="center" cellspacing="2" >
+      <tr>
+        <td><a href="index.html">Home</a></td>
+        <td width="200"></td>
+        <td><a href="login.html">Login</a></td>
+        <td width="200"></td>
+        <td><a href="register.html">Registration</a></td>
+        <td width="200"></td>
+        <td><a href="catalogue.html">Catalogue</a></td>
+        <td width="200"></td>
+       
+        <td><a href="cart.html">Cart</a></td>
+      </tr>
+    </table>
+  </nav>
+  <hr>
+
+  <!-- Main layout using table -->
+  <table border="1" width="100%" cellpadding="10" cellspacing="0">
+    <tr>
+      <!-- Left column with categories -->
+      <td width="20%"  align="center">
+        <a href="cse.html">CSE</a></td>
+        <td rowspan="4">
+          <h3>Registration Page</h3>
+                <form>
+                    Full Name: <input type="text" name="fullname"><br><br>
+                    Password: <input type="password" name="password"><br><br>
+                    Email: <input type="email" name="email"><br><br>
+                    Mobile No: <input type="text" name="mobile"><br><br>
+                    Gender: 
+                    <input type="radio" name="gender" value="male"> Male
+                    <input type="radio" name="gender" value="female"> Female<br><br>
+                    Date of Birth: <input type="date" name="dob"><br><br>
+                    Known Languages: 
+                    <input type="checkbox" name="lang" value="English"> English
+                    <input type="checkbox" name="lang" value="Telugu"> Telugu
+                    <input type="checkbox" name="lang" value="Hindi"> Hindi
+                    <input type="checkbox" name="lang" value="Tamil"> Tamil<br><br>
+                    Address:<br>
+                    <textarea name="address" rows="4" cols="40"></textarea><br><br>
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </form>
+  
+                
+            </td>
+        </tr>
+         <td align="center"><a href="ece.html">ECE</a></td>
+        </tr>
+        <tr>
+          <td align="center"><a href="eee.html">EEE</a></td>
+        </tr>
+        <tr>
+          <td align="center"><a href="civil.html">CIVIL</a></td>
+        </tr>
+    </table>
+</body>
+</html>

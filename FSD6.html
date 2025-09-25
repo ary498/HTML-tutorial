@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cart</title>
+</head>
+<body>
+
+
+<header>
+    <nav>
+        <table align="center" border="2" style="border-collapse: collapse; align-items: center;">
+    <tr>
+      
+      <td colspan="5" align="center">
+        <img src="/images/logo2.png" alt="Book Icon" style="display: inline-block; vertical-align: middle; margin-right: 10px; height: 100px; width:100px">
+        <h1 style="display: inline-block; vertical-align: middle; margin: 0;">Online Book Store</h1>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%" align="center"><a href="index.html">Home</a></td>
+      <td width="22%" align="center"><a href="login.html">Login</a></td>
+      <td width="21%" align="center"><a href="register.html">Registration</a></td>
+      <td width="22%" align="center"><a href="catalogue.html">Catalogue</a></td>
+      <td width="20.5%" align="center"><a href="cart.html">Cart</a></td>
+    </tr>
+</table>
+
+
+    </nav>
+    
+</header>
+
+<form>
+    <table border="1" align="center" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Book Name</th>
+            <th>Price ($)</th>
+            <th>Quantity</th>
+            <th>Total ($)</th>
+        </tr>
+        <tr>
+            <td>Book 1</td>
+            <td>10</td>
+            <td><input type="number" name="qty1" value="1" min="1"></td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>Book 2</td>
+            <td>15</td>
+            <td><input type="number" name="qty2" value="2" min="1"></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td>Book 3</td>
+            <td>20</td>
+            <td><input type="number" name="qty3" value="1" min="1"></td>
+            <td>20</td>
+        </tr>
+
+        <tr>
+            <td colspan="3" align="right"><strong>Total Amount:</strong></td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td colspan="4" align="center">
+                <input type="submit" value="Proceed to Checkout" name="checkout">
+            </td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
