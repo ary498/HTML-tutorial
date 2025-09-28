@@ -1,69 +1,106 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>CSE Catalogue - Online Book Store</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
 <body>
-    <table border="1" width="100%" cellspacing="0" cellpadding="5">
-        <!-- Header -->
-        <tr>
-            <td colspan="5" align="center">
-                <img src="/images/logo2.png" alt="Book Icon" style="display: inline-block; vertical-align: middle; margin-right: 10px; height: 100px; width:100px">
-                <h1 style="display: inline-block; vertical-align: middle; margin: 0;">Online Book Store</h1>
+    <main>
+    <fieldset>
+        <header>
+            <table width="70%">
+            <tr>
+               <th><img src="images/logo.png" alt="logo"></th>
+               <th><h1>ONLINE BOOK STORE</h1></th>
+            </tr>
+        </table>
+        </header><br>
+        <hr>
+        <table width="100%">
+            <tr>
+               <nav>
+                    <article>
+                        <th ><a href="index.html">HOME</a></th>
+                        <th><a href="login.html">LOGIN</a></th>
+                        <th><a href="registration.html">REGISTRATION</a></th>
+                        <th><a href="">CATALOGUE</a></th>
+                        <th><a href="cart.html">CART</a></th>
+                    </article>
+                </nav>  
+            </tr>
+        </table>
+        <br><hr>
+        <table border="black">
+        <tr height="75px">
+            <td >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="cse.html">CSE</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+            <td rowspan="4" width="100%">
+                <form action="">
+                <table align="center">
+                        <caption><h3>Registration Page</h3></caption>
+                        <tr>
+                            <th colspan="">Full Name:</th>
+                            <td><input type="text" placeholder="Enter Name" id="full_name"></td>
+                            
+                        </tr>
+                        <tr>
+                            <th>Enter Password:</th>
+                            <td><input type="password" placeholder="Password" id="password"></td>
+                        </tr>
+                        <tr>
+                            <th>Email:</th>
+                            <td><input type="email" placeholder="......@gmail.com" id="email"></td>
+                        </tr>
+                        <tr>
+                            <th>Mobile no.</th>
+                            <td><input type="tel" id="mobile" placeholder="Moblile Number Please"></td>
+                        </tr>
+                        <tr>
+                            <th>D.O.B:</th>
+                            <td><input type="date" id="birth"></td>
+                        </tr>
+                        <tr>
+                           <th>Gender:</th>
+                           <td> Male<input type="radio" id="male" name="gender">
+                             Female<input type="radio" id="female" name="gender"></td>
+                        </tr>
+                        <tr>
+                            <th colspan="">Language Known:</th>
+                            <td>
+                                Hindi<input type="checkbox"  id="hindi">
+                                English<input type="checkbox"  id="english">
+                                Urdu <input type="checkbox"  id="urdu">
+                                Tamil<input type="checkbox"  id="tamil">
+                            </td>
+                        </tr>
+                        <tr>
+                            <th>Address:</th>
+                            <td><textarea name="address" id="address"cols="35" rows="4">enter your address</textarea></td>
+                        </tr>
+                        <tr>
+                            <th colspan="2" align="right">
+                                <input type="submit">
+                                <input type="reset">
+                            </th>
+                        </tr>
+                    </table>
+                    </form>
             </td>
         </tr>
-        <tr>
-            <td width="20%" align="center"><a href="index.html">Home</a></td>
-            <td width="20%" align="center"><a href="login.html">Login</a></td>
-            <td width="20%" align="center"><a href="register.html">Registration</a></td>
-            <td width="20%" align="center"><a href="catalogue.html">Catalogue</a></td>
-            <td width="20%" align="center"><a href="cart.html">Cart</a></td>
-            
-
+        <tr height="75px">
+            <td >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="ece.html">ECE</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
         </tr>
-        </table>
-        <table border="1" width="100%" cellspacing="0" cellpadding="5">
-
-        <!-- Main Content -->
-        <tr>
-            <!-- Left Navigation -->
-            <td width="20%" valign="top">
-        <table border="1" width="100%" style="border-collapse: collapse; height: 400px;">
-          <tr><td align="center"><a href="cse.html">CSE</a></td></tr>
-          <tr><td align="center"><a href="ece.html">ECE</a></tr>
-          <tr><td align="center"><a href="eee.html">EEE</a></tr>
-          <tr><td align="center"><a href="civil.html">CIVIL</a></tr>
-
-        </table>
-      </td>
-            <!-- Right Content -->
-            <td width="80%" valign="top">
-                <h3 style="text-align: center;">EEE Books</h3>
-                <table width="100%" cellspacing="0" cellpadding="5">
-                    <tr>
-                        <td><img src="/images/eee1.webp" alt="Book Icon" style="width: 150px; height: 200px;"></td>
-                        <td><img src="/images/eee2.webp" alt="Book Icon" style="width: 150px; height: 200px;"></td>     
-                        <td><img src="/images/eee3.webp" alt="Book Icon" style="width: 150px; height: 200px;"></td>
-                        <td><img src="/images/eee4.webp" alt="Book Icon" style="width: 150px; height: 200px;"></td>
-                        <td><img src="/images/eee5.webp" alt="Book Icon" style="width: 150px; height: 200px;"></td>
-                    </tr>
-                    <tr>
-                        <td>Rs. 2,375</td>
-                        <td>Rs. 2,375</td>
-                        <td>Rs. 870</td>
-                        <td>Rs. 2375</td>
-                        <td>Rs. 2375</td>
-                    </tr>
-                    <tr>
-                        <td><a href="cart.html"><img src="/images/add2cart2.png"></a><br><br></td>
-                        <td><a href="cart.html"><img src="/images/add2cart2.png"></a><br><br></td>
-                        <td><a href="cart.html"><img src="/images/add2cart2.png"></a><br><br></td>
-                        <td><a href="cart.html"><img src="/images/add2cart2.png"></a><br><br></td>
-                        <td><a href="cart.html"><img src="/images/add2cart2.png"></a><br><br></td>
-                    </tr>
-                </table>
-            </td>
+        <tr height="75px">
+            <td >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="eee.html">EEE</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
         </tr>
-    </table>
+        <tr height="75px">
+            <td >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="civil.html">CIVIl</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+        </tr>
+        
+       </table><br>
+
+        
+        
+    </fieldset></main>
 </body>
 </html>
